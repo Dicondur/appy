@@ -44,7 +44,7 @@
     "jsonwebtoken": "^7.1.9",
     "lodash": "~3.10.1",
     "lodash-pickdeep": "^1.0.2",
-    "mongoose": "5.0.9",
+    "mongoose": "9.1.6",
     "nes": "^8.1.0",
     "node-uuid": "^1.4.7",
     "nodemailer": "^2.6.4",
@@ -54,7 +54,7 @@
     "q": "^1.4.1",
     "request-promise": "^4.2.2",
     "require-dir": "^0.3.2",
-    "rest-hapi": "^1.2.0",
+    "rest-hapi": "^3.2.0",
     "useragent": "^2.3.0",
     "zxcvbn": "^4.4.2"
   },
