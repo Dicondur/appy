@@ -60,7 +60,7 @@
   },
   "devDependencies": {
     "babel-eslint": "^8.2.3",
-    "eslint": "^4.19.1",
+    "eslint": "^10.0.1",
     "eslint-config-prettier": "^2.9.0",
     "eslint-config-prettier-standard": "^2.0.0",
     "eslint-config-standard": "^11.0.0",
@@ -74,6 +74,6 @@
     "lint-staged": "^7.1.0",
     "nodemon": "^1.17.5",
     "prettier": "1.12.1",
-    "rewire": "^4.0.1"
+    "rewire": "^9.0.1"
   }
 }
